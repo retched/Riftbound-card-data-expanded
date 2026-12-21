@@ -3,9 +3,9 @@
 Complete, machine-readable card data for the **Riftbound** TCG — every set,
 pulled straight from Riot's own official card gallery.
 
-**1,180 cards** across Origins, Proving Grounds, Spiritforged, Unleashed and
-Vendetta, including alternate arts and signed printings, each flagged so you can
-filter them out.
+**1,408 cards** across Origins, Proving Grounds, Spiritforged, Unleashed,
+Vendetta, and Radiance including alternate arts and signed printings, each
+flagged so you can filter them out.
 
 - **`cards.json`** — full dataset, ~1 MB
 - **`cards.csv`** — same data, spreadsheet-friendly
