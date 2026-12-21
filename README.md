@@ -73,10 +73,10 @@ a trap if you assume it's current tournament wording.
 | `illustrator` | Artist credit |
 | `orientation` | `portrait` or `landscape` |
 | `isAltArt`, `isSigned`, `isVariant` | Filter flags |
-| `ability` | Plain text, line breaks preserved, symbols as tokens |
+| `ability` | Plain text, line breaks preserved, symbols as tokens (as printed, no errata) |
 | `abilityHtml` | Riot's original HTML, symbols as `:rb_*:` codes |
-| `effect` |  Plain text, line breaks preserved, symbols as tokens |
-| `abilityHtml` | Riot's original HTML, symbols as `:rb_*:` codes (Listed as ability on the Gallyery) |
+| `effect` |  Plain text, line breaks preserved, symbols as tokens (as printed, no errata) |
+| `effectHtml` | Riot's original HTML, symbols as `:rb_*:` codes (Listed as ability on the Gallyery) |
 | `imageUrl` | Direct link to full-resolution art on Riot's CDN |
 
 ### Symbol tokens in `text`
@@ -89,7 +89,7 @@ a trap if you assume it's current tournament wording.
 | `{might}` | Might |
 | `{exhaust}` | Exhaust |
 
-`textHtml` keeps Riot's raw `:rb_rune_fury:` style codes if you'd rather map them
+`abilityHtml` and `effectHtml` keeps Riot's raw `:rb_rune_fury:` style codes if you'd rather map them
 yourself.
 
 ### Gotcha: collector numbers are not unique
